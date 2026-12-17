@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300">
+<title>Euiyeon Kim · Integrated Circuit Design</title>
+<defs>
+<linearGradient id="paper" x2="1" y2="0.45"><stop offset="0.000" stop-color="#171628"/><stop offset="1.000" stop-color="#322447"/></linearGradient>
+<linearGradient id="spectrum" x2="1" y2="0.45"><stop offset="0.000" stop-color="#527bfa"/><stop offset="0.333" stop-color="#8c63f0"/><stop offset="0.667" stop-color="#ed80c3"/><stop offset="1.000" stop-color="#ffb473"/></linearGradient>
+<linearGradient id="chip" x2="1" y2="0.45"><stop offset="0.000" stop-color="#94e9ff"/><stop offset="0.250" stop-color="#757afa"/><stop offset="0.500" stop-color="#aa6bf4"/><stop offset="0.750" stop-color="#f299c6"/><stop offset="1.000" stop-color="#ffda97"/></linearGradient>
+<linearGradient id="side" x2="1" y2="0.45"><stop offset="0.000" stop-color="#4e51bb"/><stop offset="0.500" stop-color="#492b97"/><stop offset="1.000" stop-color="#a656be"/></linearGradient>
+<linearGradient id="edge" x2="1" y2="0.45"><stop offset="0.000" stop-color="#d6fcff"/><stop offset="0.500" stop-color="#e1d9ff"/><stop offset="1.000" stop-color="#fff4cd"/></linearGradient>
+<clipPath id="card"><rect width="1120" height="300" rx="22"/></clipPath>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.1" fill="#ac95fa" opacity=".32"/></pattern>
+<pattern id="bit" width="8" height="8" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="5.5" height="5.5" rx="1" fill="#fff" opacity=".48"/></pattern>
+</defs>
+<g clip-path="url(#card)">
+<rect width="1120" height="300" fill="url(#paper)"/>
+<path d="M540 0H1120V300H486C677 230 594 102 540 0Z" fill="url(#dots)"/>
+<g fill="none" stroke="#ac95fa" stroke-width="1.5" opacity=".45">
+<polyline points="785,166 696,120 651,120 537,44"/><circle cx="651" cy="120" r="3.4" fill="#171628"/>
+<polyline points="785,180 689,134 644,134 537,66"/><circle cx="644" cy="134" r="3.4" fill="#171628"/>
+<polyline points="785,194 682,148 637,148 537,88"/><circle cx="637" cy="148" r="3.4" fill="#171628"/>
+<polyline points="785,208 675,162 630,162 537,110"/><circle cx="630" cy="162" r="3.4" fill="#171628"/>
+<polyline points="785,222 668,176 623,176 537,132"/><circle cx="623" cy="176" r="3.4" fill="#171628"/>
+<polyline points="915,166 1004,120 1049,120 1163,44"/><circle cx="1049" cy="120" r="3.4" fill="#171628"/>
+<polyline points="915,180 1011,134 1056,134 1163,66"/><circle cx="1056" cy="134" r="3.4" fill="#171628"/>
+<polyline points="915,194 1018,148 1063,148 1163,88"/><circle cx="1063" cy="148" r="3.4" fill="#171628"/>
+<polyline points="915,208 1025,162 1070,162 1163,110"/><circle cx="1070" cy="162" r="3.4" fill="#171628"/>
+<polyline points="915,222 1032,176 1077,176 1163,132"/><circle cx="1077" cy="176" r="3.4" fill="#171628"/><path d="M860 196v35l160 91"/><path d="M879 196v30l160 91"/><path d="M898 196v25l160 91"/><path d="M917 196v20l160 91"/><path d="M936 196v15l160 91"/><path d="M840 196v35l-160 91"/><path d="M821 196v30l-160 91"/><path d="M802 196v25l-160 91"/><path d="M783 196v20l-160 91"/><path d="M764 196v15l-160 91"/></g>
+<g transform="translate(850 74)">
+<path d="M-156 89v10l156 89 156-89V89Z" fill="url(#side)"/>
+<path d="M0 178v10l156-89V89Z" fill="#3e2786" opacity=".38"/>
+<path d="M0 0 156 89 0 178 -156 89Z" fill="#5443af" stroke="url(#edge)" stroke-width="2"/>
+</g>
+<g transform="translate(850 52)">
+<path d="M-156 89v10l156 89 156-89V89Z" fill="url(#side)"/>
+<path d="M0 178v10l156-89V89Z" fill="#3e2786" opacity=".38"/>
+<path d="M0 0 156 89 0 178 -156 89Z" fill="url(#spectrum)" stroke="url(#edge)" stroke-width="2"/>
+</g>
+<g transform="translate(850 28)">
+<path d="M-156 89v10l156 89 156-89V89Z" fill="url(#side)"/>
+<path d="M0 178v10l156-89V89Z" fill="#3e2786" opacity=".38"/>
+<path d="M0 0 156 89 0 178 -156 89Z" fill="url(#chip)" stroke="url(#edge)" stroke-width="2"/>
+</g>
+<g transform="matrix(.78 .445 -.78 .445 850 28)" fill="none" stroke="#fff">
+<rect x="12" y="12" width="176" height="176" rx="4" stroke-opacity=".82" stroke-width="1.4"/>
+<rect x="21" y="21" width="158" height="158" stroke-opacity=".65" stroke-width="1.4"/><rect x="29" y="29" width="64" height="65" rx="2" fill="#251781" fill-opacity=".27" stroke-opacity=".65"/><rect x="33" y="33" width="56" height="57" fill="url(#bit)" stroke="none"/><rect x="29" y="102" width="64" height="69" rx="2" fill="#251781" fill-opacity=".27" stroke-opacity=".65"/><rect x="33" y="106" width="56" height="61" fill="url(#bit)" stroke="none"/><rect x="101" y="29" width="70" height="33" rx="2" fill="#251781" fill-opacity=".27" stroke-opacity=".65"/><rect x="105" y="33" width="62" height="25" fill="url(#bit)" stroke="none"/><rect x="101" y="70" width="70" height="56" rx="2" fill="#251781" fill-opacity=".27" stroke-opacity=".65"/><rect x="105" y="74" width="62" height="48" fill="url(#bit)" stroke="none"/><rect x="101" y="134" width="70" height="37" rx="2" fill="#251781" fill-opacity=".27" stroke-opacity=".65"/><rect x="105" y="138" width="62" height="29" fill="url(#bit)" stroke="none"/><g transform="rotate(0 100 100)" fill="#fff" stroke="none" opacity=".85"><rect x="25" y="14" width="6" height="5"/><rect x="35" y="14" width="6" height="5"/><rect x="45" y="14" width="6" height="5"/><rect x="55" y="14" width="6" height="5"/><rect x="65" y="14" width="6" height="5"/><rect x="75" y="14" width="6" height="5"/><rect x="85" y="14" width="6" height="5"/><rect x="95" y="14" width="6" height="5"/><rect x="105" y="14" width="6" height="5"/><rect x="115" y="14" width="6" height="5"/><rect x="125" y="14" width="6" height="5"/><rect x="135" y="14" width="6" height="5"/><rect x="145" y="14" width="6" height="5"/><rect x="155" y="14" width="6" height="5"/><rect x="165" y="14" width="6" height="5"/></g><g transform="rotate(90 100 100)" fill="#fff" stroke="none" opacity=".85"><rect x="25" y="14" width="6" height="5"/><rect x="35" y="14" width="6" height="5"/><rect x="45" y="14" width="6" height="5"/><rect x="55" y="14" width="6" height="5"/><rect x="65" y="14" width="6" height="5"/><rect x="75" y="14" width="6" height="5"/><rect x="85" y="14" width="6" height="5"/><rect x="95" y="14" width="6" height="5"/><rect x="105" y="14" width="6" height="5"/><rect x="115" y="14" width="6" height="5"/><rect x="125" y="14" width="6" height="5"/><rect x="135" y="14" width="6" height="5"/><rect x="145" y="14" width="6" height="5"/><rect x="155" y="14" width="6" height="5"/><rect x="165" y="14" width="6" height="5"/></g><g transform="rotate(180 100 100)" fill="#fff" stroke="none" opacity=".85"><rect x="25" y="14" width="6" height="5"/><rect x="35" y="14" width="6" height="5"/><rect x="45" y="14" width="6" height="5"/><rect x="55" y="14" width="6" height="5"/><rect x="65" y="14" width="6" height="5"/><rect x="75" y="14" width="6" height="5"/><rect x="85" y="14" width="6" height="5"/><rect x="95" y="14" width="6" height="5"/><rect x="105" y="14" width="6" height="5"/><rect x="115" y="14" width="6" height="5"/><rect x="125" y="14" width="6" height="5"/><rect x="135" y="14" width="6" height="5"/><rect x="145" y="14" width="6" height="5"/><rect x="155" y="14" width="6" height="5"/><rect x="165" y="14" width="6" height="5"/></g><g transform="rotate(270 100 100)" fill="#fff" stroke="none" opacity=".85"><rect x="25" y="14" width="6" height="5"/><rect x="35" y="14" width="6" height="5"/><rect x="45" y="14" width="6" height="5"/><rect x="55" y="14" width="6" height="5"/><rect x="65" y="14" width="6" height="5"/><rect x="75" y="14" width="6" height="5"/><rect x="85" y="14" width="6" height="5"/><rect x="95" y="14" width="6" height="5"/><rect x="105" y="14" width="6" height="5"/><rect x="115" y="14" width="6" height="5"/><rect x="125" y="14" width="6" height="5"/><rect x="135" y="14" width="6" height="5"/><rect x="145" y="14" width="6" height="5"/><rect x="155" y="14" width="6" height="5"/><rect x="165" y="14" width="6" height="5"/></g></g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<g transform="translate(52 53)" fill="url(#spectrum)"><rect width="51" height="7" y="7" rx="3.5"/></g>
+<text x="118" y="70" font-size="19" font-weight="600" letter-spacing="3.2" fill="#b9abff">IC DESIGN</text>
+<text x="47" y="157" font-size="76" font-weight="700" letter-spacing="-3" fill="#f4f2ff">Euiyeon Kim</text>
+<text x="52" y="205" font-size="25" font-weight="500" fill="#d3cde9">Analog · Mixed-Signal · Memory</text>
+</g>
+<path d="M-30 284 Q125 234 274 269T585 273 T925 282 T1190 246V340H-30Z" fill="url(#spectrum)" opacity=".15"/>
+<path d="M-30 267 Q100 238 289 279T635 272 T998 274 T1190 256V340H-30Z" fill="url(#spectrum)" opacity=".42"/>
+<path d="M-20 274 C180 238 293 332 559 288 S896 328 1140 258V310H-20Z" fill="url(#spectrum)"/>
+</g></svg>
