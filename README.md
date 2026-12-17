@@ -1,4 +1,7 @@
-<img src="./assets/Calm.gif" alt="집적회로와 배선을 따라 흐르는 신호" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/chip-dark.svg">
+  <img src="./assets/chip-light.svg" alt="Euiyeon Kim · 3D 칩의 입출력 핀과 내부 회로를 따라 흐르는 신호" width="100%">
+</picture>
 
 **김의연** · Semiconductor Science Major, Dongguk University &nbsp;·&nbsp; [회로설계 포트폴리오](https://github.com/xkzl0911-hash/circuit-design-portfolio)
 
