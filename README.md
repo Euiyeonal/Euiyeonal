@@ -1,26 +1,19 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/ic-dark.svg">
-  <img src="./assets/ic-light.svg" alt="Euiyeon Kim · Analog, Mixed-Signal &amp; Memory IC Design" width="100%">
+  <img src="./assets/ic-light.svg" alt="Euiyeon Kim · CMOS 이미지 센서의 픽셀 배열, ADC, SRAM 배치와 배선 애니메이션" width="100%">
 </picture>
 
-## About Me
-
-**김의연** · 동국대학교 반도체과학전공<br>
-Semiconductor Science Major, Dongguk University
-
-CMOS 이미지 센서와 메모리 회로를 설계합니다. 요즘은 8T SRAM에 가중치를 저장하고 회로 안에서 직접 갱신하는 온칩 학습을 연구하고 있습니다.
-
-[회로설계 포트폴리오](https://github.com/xkzl0911-hash/circuit-design-portfolio) &nbsp;·&nbsp; [개인 프로젝트](#개인-프로젝트) &nbsp;·&nbsp; [학부 과제](#학부-과제)
+**김의연** · Semiconductor Science Major, Dongguk University &nbsp;·&nbsp; [회로설계 포트폴리오](https://github.com/xkzl0911-hash/circuit-design-portfolio)
 
 ## 개인 프로젝트
 
-**01 &nbsp; [SRAM 기반 인공신경망(진행중)](https://github.com/xkzl0911-hash/circuit-design-portfolio/blob/main/reports/CIM/8T%20SRAM%20On-Chip%20Learning.pdf)** &nbsp; [설계 보고서 PDF](https://github.com/xkzl0911-hash/circuit-design-portfolio/blob/main/reports/CIM/8T%20SRAM%20On-Chip%20Learning.pdf) · [기획서 PDF](https://github.com/xkzl0911-hash/circuit-design-portfolio/blob/main/reports/CIM/SRAM-CIM%20Accelerator%20Proposal.pdf)
+**[SRAM 기반 인공신경망(진행중)](https://github.com/xkzl0911-hash/circuit-design-portfolio/blob/main/reports/CIM/8T%20SRAM%20On-Chip%20Learning.pdf)** &nbsp; [기획서 PDF](https://github.com/xkzl0911-hash/circuit-design-portfolio/blob/main/reports/CIM/SRAM-CIM%20Accelerator%20Proposal.pdf)
 
-8T SRAM에서 읽은 가중치로 연산하고, 갱신한 값을 같은 메모리에 다시 저장합니다. Spectre 시뮬레이션에서 104회에 걸쳐 계산값, 레지스터 값, SRAM 저장값을 정수 기준 모델과 대조했습니다.
+8T SRAM에 갱신한 가중치를 저장하고 다음 입력에서 다시 읽는 회로를 설계했습니다. Spectre에서 104번의 갱신을 추적한 결과, 연산 출력과 레지스터·SRAM 저장값이 매번 기준 모델과 일치했습니다.
 
-**02 &nbsp; [Optuna 기반 OP-Amp 스펙 최적화](https://github.com/xkzl0911-hash/circuit-design-portfolio/blob/main/projects/opamp-optimization/results/Optuna%20Op-Amp%20Optimization.pdf)** &nbsp; [PDF](https://github.com/xkzl0911-hash/circuit-design-portfolio/blob/main/projects/opamp-optimization/results/Optuna%20Op-Amp%20Optimization.pdf) · [Python 코드](https://github.com/xkzl0911-hash/circuit-design-portfolio/blob/main/projects/opamp-optimization/README.md)
+**[Optuna 기반 OP-Amp 스펙 최적화](https://github.com/xkzl0911-hash/circuit-design-portfolio/blob/main/projects/opamp-optimization/results/Optuna%20Op-Amp%20Optimization.pdf)** &nbsp; [Python 코드](https://github.com/xkzl0911-hash/circuit-design-portfolio/blob/main/projects/opamp-optimization/README.md)
 
-Optuna의 TPE로 2단 OP-Amp의 MOS 폭과 보상 소자 값을 탐색했습니다. LTspice에서 이득, 위상여유, 대역폭과 소비전력을 측정해 후보를 비교했습니다.
+Optuna로 2단 OP-Amp의 트랜지스터 폭과 보상 소자 값을 정하고 LTspice로 성능을 비교했습니다. 100회 탐색에서 가장 좋은 후보의 이득은 78.6 dB, 위상여유는 73.1°였습니다. 대역폭과 MOS 포화 여유는 목표에 미치지 못했습니다.
 
 ## 학부 과제
 
@@ -38,7 +31,3 @@ Optuna의 TPE로 2단 OP-Amp의 MOS 폭과 보상 소자 값을 탐색했습니�
 | 전자회로 | [Network Transfer Function Analysis](https://github.com/xkzl0911-hash/circuit-design-portfolio/blob/main/reports/Electronic/Network%20Transfer%20Function%20Analysis.pdf) | KVL·KCL과 임피던스를 이용한 전달함수 유도 및 Cadence 검증 |
 | 전자회로 | [RLC Circuit Analysis](https://github.com/xkzl0911-hash/circuit-design-portfolio/blob/main/reports/Electronic/RLC%20Circuit%20Analysis.pdf) | 라플라스 변환·테브난·노턴 정리를 이용한 RLC 회로 해석 |
 | 전자회로 | [Op-Amp and Low-Pass Filter Design](https://github.com/xkzl0911-hash/circuit-design-portfolio/blob/main/reports/Electronic/Op-Amp%20and%20Low-Pass%20Filter%20Design.pdf) | 보드선도 분석, OP-Amp 응용 회로와 저역통과필터 설계 |
-
-## Tools & Languages
-
-<img src="./assets/cadence-virtuoso.svg" height="28" alt="Cadence Virtuoso"> <img src="./assets/spectre.svg" height="28" alt="Spectre"> <img src="./assets/ltspice.svg" height="28" alt="LTspice"> <img src="./assets/python.svg" height="28" alt="Python"> <img src="./assets/verilog.svg" height="28" alt="Verilog">
