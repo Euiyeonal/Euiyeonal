@@ -1,19 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/chip-dark.svg">
-  <img src="./assets/chip-light.svg" alt="Euiyeon Kim · 3D 칩의 입출력 핀과 내부 회로를 따라 흐르는 신호" width="100%">
-</picture>
+<img src="./assets/Calm.gif" alt="집적회로와 배선을 따라 흐르는 신호" width="100%">
 
 **김의연** · Semiconductor Science Major, Dongguk University &nbsp;·&nbsp; [회로설계 포트폴리오](https://github.com/xkzl0911-hash/circuit-design-portfolio)
-
-## 개인 프로젝트
-
-**[SRAM 기반 인공신경망(진행중)](https://github.com/xkzl0911-hash/circuit-design-portfolio/blob/main/reports/CIM/8T%20SRAM%20On-Chip%20Learning.pdf)** &nbsp; [기획서 PDF](https://github.com/xkzl0911-hash/circuit-design-portfolio/blob/main/reports/CIM/SRAM-CIM%20Accelerator%20Proposal.pdf)
-
-8T SRAM에 갱신한 가중치를 저장하고 다음 입력에서 다시 읽는 회로를 설계했습니다. Spectre에서 104번의 갱신을 추적한 결과, 연산 출력과 레지스터·SRAM 저장값이 매번 기준 모델과 일치했습니다.
-
-**[Optuna 기반 OP-Amp 스펙 최적화](https://github.com/xkzl0911-hash/circuit-design-portfolio/blob/main/projects/opamp-optimization/results/Optuna%20Op-Amp%20Optimization.pdf)** &nbsp; [Python 코드](https://github.com/xkzl0911-hash/circuit-design-portfolio/blob/main/projects/opamp-optimization/README.md)
-
-Optuna로 2단 OP-Amp의 트랜지스터 폭과 보상 소자 값을 정하고 LTspice로 성능을 비교했습니다. 100회 탐색에서 가장 좋은 후보의 이득은 78.6 dB, 위상여유는 73.1°였습니다. 대역폭과 MOS 포화 여유는 목표에 미치지 못했습니다.
 
 ## 학부 과제
 
