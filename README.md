@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/ic-dark.svg">
-  <img src="./assets/ic-light.svg" alt="Euiyeon Kim · CMOS 이미지 센서의 픽셀 배열, ADC, SRAM 배치와 배선 애니메이션" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cis-layout-dark.svg">
+  <img src="./assets/cis-layout-light.svg" alt="Euiyeon Kim · CMOS 이미지 센서의 픽셀 배열, ADC, SRAM 배치와 배선 애니메이션" width="100%">
 </picture>
 
 **김의연** · Semiconductor Science Major, Dongguk University &nbsp;·&nbsp; [회로설계 포트폴리오](https://github.com/xkzl0911-hash/circuit-design-portfolio)
