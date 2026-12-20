@@ -4,7 +4,7 @@
 </picture>
 
 **김의연** · Semiconductor Science Major, Dongguk University &nbsp;·&nbsp; [회로설계 포트폴리오](https://github.com/Euiyeonal/Euiyeonal/tree/main/reports)
-포트폴리오용 
+
 ## 학부 과제
 
 ### 2026년 2학기
