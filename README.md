@@ -5,6 +5,12 @@
 
 **김의연** · Semiconductor Science Major, Dongguk University &nbsp;·&nbsp; [회로설계 포트폴리오](https://github.com/Euiyeonal/Euiyeonal/tree/main/reports)
 
+## 개인 프로젝트
+
+| 분야 | 프로젝트명 | 주요 내용 | 시연 영상 · 안내서 |
+| :--- | :--- | :--- | :--- |
+| Analog IC / EDA Automation | [**RL & Bayesian Op-Amp Sizing Optimizer**](projects/rl-bayesian-opamp-optimizer/README.md) | Fitted Q 강화학습과 Bayesian 확률추론 기반 4종 Op-Amp(`P2 · N2 · FC · TC`) 자동 사이징 및 Cadence Spectre·ViVA·Virtuoso 실측 검증 데스크톱 앱 | [▶ 시연 영상 보기](https://euiyeonal.github.io/Euiyeonal/projects/rl-bayesian-opamp-optimizer/demo.html) · [기술 안내서](projects/rl-bayesian-opamp-optimizer/README.md) |
+
 ## 학부 과제
 
 ### 2026년 2학기

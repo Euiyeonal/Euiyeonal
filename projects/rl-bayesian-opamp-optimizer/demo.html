@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RL &amp; Bayesian Op-Amp Sizing Optimizer — 시연 영상</title>
+  <style>
+    :root {
+      --bg: #f6f5f0;
+      --surface: #ffffff;
+      --ink: #1e231f;
+      --sub: #58605a;
+      --muted: #8a918b;
+      --line: #d9dbd4;
+      --accent: #a04122;
+      --accent-soft: #f7ece7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", sans-serif;
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 24px 48px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 20px;
+    }
+    .kicker {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 4px 0 4px;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .sub {
+      margin: 0;
+      color: var(--sub);
+      font-size: 14px;
+    }
+    .links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .links a {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 7px 13px;
+      border-radius: 6px;
+    }
+    .links a:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .player-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 14px;
+      box-shadow: 0 4px 18px rgba(24, 28, 25, 0.05);
+    }
+    video {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 6px;
+      background: #efeee9;
+    }
+    .chapters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid #eceee8;
+    }
+    .chap {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .chap span {
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      margin-right: 6px;
+      font-weight: 500;
+    }
+    .chap:hover, .chap.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .chap.active span { color: var(--accent); }
+    .meta {
+      margin-top: 16px;
+      color: var(--sub);
+      font-size: 13px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="kicker">Personal Project · Analog IC / EDA Automation</div>
+        <h1>RL &amp; Bayesian Op-Amp Sizing Optimizer</h1>
+        <p class="sub">Fitted Q 강화학습 · Bayesian 확률추론 · Cadence Spectre / ViVA 4K / Virtuoso 5K 실측 검증 시연</p>
+      </div>
+      <div class="links">
+        <a href="https://github.com/Euiyeonal/Euiyeonal/blob/main/projects/rl-bayesian-opamp-optimizer/README.md">기술 안내서 (README)</a>
+        <a href="https://github.com/Euiyeonal">GitHub 프로필</a>
+        <a href="./media/opamp_demo_github.mp4" download>MP4 다운로드</a>
+      </div>
+    </header>
+
+    <section class="player-card">
+      <video id="demo" controls playsinline preload="metadata" poster="./media/storyboard.png">
+        <source src="./media/opamp_demo_github.mp4" type="video/mp4">
+        브라우저가 HTML5 비디오를 지원하지 않습니다. <a href="./media/opamp_demo_github.mp4">MP4 파일 다운로드</a>
+      </video>
+
+      <div class="chapters" id="chapters">
+        <button class="chap active" data-t="2.2"><span>0:02</span>01 설계 조건</button>
+        <button class="chap" data-t="11.4"><span>0:11</span>02 Spectre 최적화</button>
+        <button class="chap" data-t="21.4"><span>0:21</span>03 목표 비교 · 보고서</button>
+        <button class="chap" data-t="31.5"><span>0:31</span>04 ViVA 4K 파형</button>
+        <button class="chap" data-t="49.4"><span>0:49</span>05 Virtuoso 5K 회로도</button>
+        <button class="chap" data-t="58.7"><span>0:58</span>실측 검증 요약</button>
+      </div>
+    </section>
+
+    <div class="meta">
+      <span>1920 × 1080 · 30 fps · 실제 Cadence Spectre / ViVA / Virtuoso 실행 화면 녹화 (대기 구간만 편집)</span>
+      <span>김의연 · Semiconductor Science, Dongguk University</span>
+    </div>
+  </div>
+
+  <script>
+    const video = document.getElementById('demo');
+    const btns = Array.from(document.querySelectorAll('.chap'));
+    btns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        video.currentTime = parseFloat(btn.dataset.t);
+        video.play();
+      });
+    });
+    video.addEventListener('timeupdate', () => {
+      const t = video.currentTime;
+      let active = btns[0];
+      for (const b of btns) {
+        if (t >= parseFloat(b.dataset.t) - 0.3) active = b;
+      }
+      btns.forEach(b => b.classList.toggle('active', b === active));
+    });
+  </script>
+</body>
+</html>
