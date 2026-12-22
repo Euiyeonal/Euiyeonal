@@ -9,7 +9,7 @@
 
 | 분야 | 프로젝트명 (Demo) | 주요 내용 |
 | :--- | :--- | :--- |
-| Analog IC / EDA Automation | [RL & Bayesian Op-Amp Sizing Optimizer](https://euiyeonal.github.io/Euiyeonal/projects/rl-bayesian-opamp-optimizer/demo.html) | Fitted Q 강화학습과 Bayesian 확률추론 기반 4종 Op-Amp(`P2 · N2 · FC · TC`) 자동 사이징 및 Cadence Spectre·ViVA·Virtuoso 실측 검증 데스크톱 앱 |
+| Analog IC / EDA Automation | [RL & Bayesian Op-Amp Sizing Optimizer](https://euiyeonal.github.io/Euiyeonal/projects/rl-bayesian-opamp-optimizer/demo.html) | Fitted Q 강화학습과 Bayesian 확률추론 기반 4종 Op-Amp 자동 사이징 및 Cadence Spectre·ViVA·Virtuoso 실측 검증 데스크톱 앱 |
 
 ## 학부 과제
 
